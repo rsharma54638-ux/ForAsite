@@ -1,0 +1,5 @@
+# ForAsite robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://forasite.com/sitemap.xml

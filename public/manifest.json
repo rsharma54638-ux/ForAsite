@@ -1,0 +1,17 @@
+{
+  "name": "ForAsite — Custom Web Apps for Local Businesses",
+  "short_name": "ForAsite",
+  "description": "We build custom web applications for local service businesses. Booking systems, customer portals, dashboards, and automation tools.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#783DEE",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
