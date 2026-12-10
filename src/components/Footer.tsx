@@ -118,7 +118,7 @@ export default function Footer() {
             © {currentYear} ForAsite. All rights reserved.
           </p>
           <p className="text-sm text-muted">
-            Built with Next.js, TypeScript, and Tailwind CSS. Deployed on Vercel.
+            Built with Next.js, TypeScript, and Tailwind CSS. Deployed on Cloudflare Pages.
           </p>
           <div className="flex flex-wrap items-center justify-center md:justify-end gap-4">
             <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="text-sm text-muted hover:text-brand transition-colors focus-ring rounded px-1 py-0.5">
