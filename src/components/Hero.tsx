@@ -154,18 +154,6 @@ export default function Hero() {
                 </div>
               </div>
             </div>
-
-            <div className="absolute -bottom-6 -left-6 lg:-left-12 lg:-bottom-8 flex items-center gap-3 bg-background rounded-xl border border-border p-4 shadow-xl animate-float max-w-xs">
-              <div className="h-12 w-12 rounded-xl bg-brand-bg flex items-center justify-center">
-                <svg className="h-6 w-6 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
-                </svg>
-              </div>
-              <div>
-                <div className="font-semibold text-foreground">Typical timeline</div>
-                <div className="text-sm text-muted">5-7 days from first call to launch</div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
