@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 
-// TODO: Replace 919999999999 with your real WhatsApp number (country code 91 for India, no + or spaces)
-const whatsappNumber = "919999999999";
+// TODO: Replace 919771624330 with your real WhatsApp number (country code 91 for India, no + or spaces)
+const whatsappNumber = "919771624330";
 
 const plans = [
   {

@@ -2,8 +2,8 @@ import Link from "next/link";
 
 const currentYear = 2026;
 
-// TODO: Replace 919999999999 with your real WhatsApp number (country code 91 for India, no + or spaces)
-const whatsappNumber = "919999999999";
+// TODO: Replace 919771624330 with your real WhatsApp number (country code 91 for India, no + or spaces)
+const whatsappNumber = "919771624330";
 const whatsappUrl = `https://wa.me/${whatsappNumber}`;
 const phoneUrl = `tel:+${whatsappNumber}`;
 // TODO: Replace with your agency's Instagram username (e.g., https://instagram.com/yourusername)

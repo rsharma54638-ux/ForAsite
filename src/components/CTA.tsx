@@ -3,8 +3,8 @@
 import Link from "next/link";
 
 export default function CTA() {
-  // TODO: Replace 919999999999 with your real WhatsApp number (country code 91 for India, no + or spaces)
-  const whatsappNumber = "919999999999";
+  // TODO: Replace 919771624330 with your real WhatsApp number (country code 91 for India, no + or spaces)
+  const whatsappNumber = "919771624330";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=Hi!%20I%20want%20a%20website%20for%20my%20business`;
   const phoneUrl = `tel:+${whatsappNumber}`;
   // TODO: Replace with your agency's Instagram username (e.g., https://instagram.com/yourusername)
