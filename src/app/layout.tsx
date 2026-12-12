@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "ForAsite — Websites for Shops, Restaurants, Gyms & Academies",
-  description: "We build affordable, mobile-friendly websites for local businesses in India. Free sample design first, ready in 5-7 days, WhatsApp support. Starter plans from ₹2,999.",
+  description: "We build affordable, mobile-friendly websites for local businesses in India. Free sample design first, ready in 5-7 days, WhatsApp support. Websites from ₹799.",
   keywords: ["website design India", "small business website", "shop website", "restaurant website", "gym website", "academy website", "affordable website", "WhatsApp website"],
   authors: [{ name: "ForAsite" }],
   creator: "ForAsite",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     url: "https://forasite.pages.dev",
     siteName: "ForAsite",
     title: "ForAsite — Websites for Shops, Restaurants, Gyms & Academies",
-    description: "We build affordable, mobile-friendly websites for local businesses in India. Free sample design first, ready in 5-7 days, WhatsApp support. Starter plans from ₹2,999.",
+    description: "We build affordable, mobile-friendly websites for local businesses in India. Free sample design first, ready in 5-7 days, WhatsApp support. Websites from ₹799.",
     images: [
       {
         url: "/og-image.png",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "ForAsite — Websites for Shops, Restaurants, Gyms & Academies",
-    description: "We build affordable, mobile-friendly websites for local businesses in India. Free sample design first, ready in 5-7 days, WhatsApp support. Starter plans from ₹2,999.",
+    description: "We build affordable, mobile-friendly websites for local businesses in India. Free sample design first, ready in 5-7 days, WhatsApp support. Websites from ₹799.",
     images: ["/og-image.png"],
   },
   other: {

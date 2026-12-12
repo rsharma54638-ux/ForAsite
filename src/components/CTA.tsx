@@ -70,8 +70,8 @@ export default function CTA() {
             <div className="text-sm text-muted">Free sample design</div>
           </div>
           <div className="p-4 rounded-xl bg-background/50 border border-border/50 backdrop-blur-sm">
-            <div className="text-2xl font-bold text-brand">₹2,999</div>
-            <div className="text-sm text-muted">Starter plan</div>
+            <div className="text-2xl font-bold text-brand">₹799</div>
+            <div className="text-sm text-muted">Websites from</div>
           </div>
           <div className="p-4 rounded-xl bg-background/50 border border-border/50 backdrop-blur-sm">
             <div className="text-2xl font-bold text-brand">5-7 days</div>
