@@ -7,8 +7,8 @@ export default function CTA() {
   const whatsappNumber = "919771624330";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=Hi!%20I%20want%20a%20website%20for%20my%20business`;
   const phoneUrl = `tel:+${whatsappNumber}`;
-  // TODO: Replace with your agency's Instagram username (e.g., https://instagram.com/yourusername)
-  const instagramUrl = "https://instagram.com/yourusername";
+  // TODO: Replace with your agency's Instagram username (e.g., https://instagram.com/forasite.dev)
+  const instagramUrl = "https://instagram.com/forasite.dev";
 
   return (
     <section id="contact" className="py-20 lg:py-32 relative overflow-hidden" aria-labelledby="cta-title">

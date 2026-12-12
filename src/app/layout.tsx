@@ -65,7 +65,7 @@ export const metadata: Metadata = {
       logo: "https://forasite.pages.dev/logo.svg",
       sameAs: [
         "https://wa.me/919771624330",
-        "https://instagram.com/forasite",
+        "https://instagram.com/forasite.dev",
       ],
       contactPoint: {
         "@type": "ContactPoint",
@@ -107,7 +107,7 @@ export default function RootLayout({
     logo: "https://forasite.pages.dev/logo.svg",
     sameAs: [
       "https://wa.me/919771624330",
-      "https://instagram.com/forasite",
+      "https://instagram.com/forasite.dev",
     ],
     contactPoint: {
       "@type": "ContactPoint",

@@ -6,8 +6,8 @@ const currentYear = 2026;
 const whatsappNumber = "919771624330";
 const whatsappUrl = `https://wa.me/${whatsappNumber}`;
 const phoneUrl = `tel:+${whatsappNumber}`;
-// TODO: Replace with your agency's Instagram username (e.g., https://instagram.com/yourusername)
-const instagramUrl = "https://instagram.com/yourusername";
+// TODO: Replace with your agency's Instagram username (e.g., https://instagram.com/forasite.dev)
+const instagramUrl = "https://instagram.com/forasite.dev";
 
 const footerLinks = {
   company: [
